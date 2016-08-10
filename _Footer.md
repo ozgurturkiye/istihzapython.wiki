@@ -1,0 +1,1 @@
+Kaynak için: http://www.istihza.com/
